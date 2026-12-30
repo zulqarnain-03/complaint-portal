@@ -131,7 +131,7 @@ mcqser/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Saad-Abbasi/mcqser.git
+   git clone https://github.com/zulqarnain-03/complaint-portal.git
    cd mcqser
    ```
 
