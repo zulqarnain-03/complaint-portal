@@ -8,7 +8,7 @@
 
 **MCQser (QuizMaster)** is an open-source, classroom-ready **online MCQ quiz platform and student assessment portal** built with **Laravel 12** and **PHP 8.2+**. Designed for teachers, institutes, and students, it streamlines multiple-choice exam creation, timed online testing, anti-cheating enforcement, instant grading, bulk CSV question/student imports, and one-click CSV result exports.
 
-> **Project Credit:** This application is **designed by one of my students, zulqarnain Abbasi** ([SoulWP](https://soulwp.com)), and published here as part of our student project showcase.
+> **Project Credit:** This application is **designed by zulqarnain Abbasi** 
 
 ---
 
@@ -243,7 +243,7 @@ This repository also includes a standalone Laravel mini-project in [`task-manage
 
 ## Credits & Attribution
 
-- **Designed & Developed by:** **Sayam Abbasi** — Student of **Saad Abbasi** ([SoulWP](https://soulwp.com))
+- **Designed & Developed by:** **Zulqarnain Abbasi** — Student of **Saad Abbasi** ([SoulWP](https://soulwp.com))
 - **Maintained & Published by:** [Saad Abbasi](https://github.com/Saad-Abbasi)
 
 ---
